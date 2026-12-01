@@ -2,7 +2,7 @@
 
 ### 🔭 I’m currently working on:  
 
-Building my submission for PayPal's AI Hackathon 2026!
+I'm building a tool to help me centralize all of my client sites and projects into one location.
 
 ### 🌱 I’m currently learning:
 
