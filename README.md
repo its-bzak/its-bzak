@@ -1,35 +1,17 @@
-## Hi! I'm Ryan.
+## Hi! My name is Ryan.
 
-### 🔭 I’m currently working on:  
+I'm a senior in college, and I'm looking to grow as an engineer. I'm looking for Full-stack, Backend and Machine Learning Engineering opportunities!
 
-I'm building a tool to help me centralize all of my client sites and projects into one location.
+### I’m currently working on:  
 
-### 🌱 I’m currently learning:
+[Portfull](https://github.com/its-bzak/portfull) - a centralized dashboard for freelance developers like myself.
 
-C++!
-
-### 👯 I’m looking to collaborate on:
-
-Absolutely anything! I'm always open to fun projects with others. Please reach out if you want to build together!
-
-### 🤔 I’m looking for help with:
-
-Understanding common engineering practices. As I continue to look for work in the industry, I want to familiarize myself with the typical way things are done.  
-These things could be naming conventions, separation of concerns, etc.
-
-### 💬 Ask me about:
-
-How I got over my tendency to stop working on a project halfway through. I have a graveyard of 20+ half-finished projects.
-
-### 📫 How to reach me:
+### How to reach me:
 
 Twitter / X: @rybzak  
 Email: barczakryan@outlook.com
 
-### 😄 Pronouns:
-He / Him
-
-### ⚡ Fun fact:
+### Fun fact:
 
 I've been programming since I was twelve years old! (Man, building Minecraft mods were fun!)
 
